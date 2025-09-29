@@ -1,0 +1,33 @@
+.hero-sec {
+    background: linear-gradient(to right,
+            #00dbde,
+            #fc00ff);
+    height: 400px;
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.icon1 {
+    font-size: 50px;
+    color: #25D366;
+}
+
+.icon2 {
+    font-size: 50px;
+    color: #FF0000;
+}
+
+.icon3 {
+    font-size: 50px;
+    color: #FFAA00;
+}
+
+.others {
+    background: linear-gradient(to right,
+            #00dbde,
+            orange,
+            #fc00ff);
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
